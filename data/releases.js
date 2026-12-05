@@ -20,7 +20,7 @@ window.PB = window.PB || {};
 
 window.PB.RELEASES = {
   /* いつ読み直したか。画面の脚注に出ます */
-  asOf: '2026-12-04',
+  asOf: '2026-12-05',
   /* どこから読んだか */
   from: 'Google カレンダー', fromEn: 'Google Calendar',
   byId: {
@@ -31,7 +31,7 @@ window.PB.RELEASES = {
       { on: '2026-12-10', note: '2026年11月分' }
     ],
     unemp: [
-      { on: '2026-12-04', note: '2026年11月分' }
+
     ],
     pce: [
 
@@ -44,7 +44,7 @@ window.PB.RELEASES = {
 
     ],
     usmb: [
-      { on: '2026-12-04', note: '2026年11月分' }
+
     ],
     jpcpi: [
       { on: '2026-12-18', note: '2026年11月分' }
