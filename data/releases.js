@@ -20,15 +20,15 @@ window.PB = window.PB || {};
 
 window.PB.RELEASES = {
   /* いつ読み直したか。画面の脚注に出ます */
-  asOf: '2026-12-10',
+  asOf: '2026-12-11',
   /* どこから読んだか */
   from: 'Google カレンダー', fromEn: 'Google Calendar',
   byId: {
     fedfunds: [
-      { on: '2026-12-10', note: '2026年12月会合' }
+
     ],
     cpi: [
-      { on: '2026-12-10', note: '2026年11月分' }
+
     ],
     unemp: [
 
@@ -50,7 +50,7 @@ window.PB.RELEASES = {
       { on: '2026-12-18', note: '2026年11月分' }
     ],
     jpcgpi: [
-      { on: '2026-12-10', note: '2026年11月分' }
+
     ],
     jpmb: [
 
